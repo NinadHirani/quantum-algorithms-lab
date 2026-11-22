@@ -41,7 +41,7 @@ All notebooks run end to end on a local simulator (tested with Qiskit 2.x, Qiski
 
 ## Related work
 
-- [CVRP with QAOA](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm): research internship project solving the capacitated vehicle routing problem with the Quantum Approximate Optimization Algorithm.
+- [CVRP with QAOA](https://github.com/NinadHirani/Solving-the-Capacitated-Vehicle-Routing-Problem-Using-the-Quantum-Approximate-Optimization-Algorithm): research internship project solving the capacitated vehicle routing problem with the Quantum Approximate Optimization Algorithm. Preprint: [Zenodo, DOI 10.5281/zenodo.23394482](https://doi.org/10.5281/zenodo.23394482).
 
 ## Author
 
