@@ -46,3 +46,7 @@ All notebooks run end to end on a local simulator (tested with Qiskit 2.x, Qiski
 ## Author
 
 Ninad Hirani · [GitHub](https://github.com/NinadHirani)
+
+## Original beginner measurement exercise
+
+`python examples/measurement_basics.py H --shots 1000 --seed 42` computes ideal single-qubit Z-basis probabilities and samples them classically with a seeded random number generator. Try `X`, `H H`, and `H Z H` to see interference. There are no external dependencies or quantum hardware calls. Verify with `python -m unittest discover -s tests -v`. The existing notebooks and course-assignment archive are unchanged. This standalone exercise is free educational material, not a commercial course or a hardware benchmark.
