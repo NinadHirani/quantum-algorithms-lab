@@ -17,9 +17,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Original exercise (standard library only)
+      - name: Original exercises (standard library only)
         run: |
           python -m unittest discover -s tests -v
-          python examples/measurement_basics.py H --shots 1000 --seed 42
+          python examples/measurement_basics.py H --shots 1000 --seed 42 > /tmp/measurement.json
+          diff -u results/measurement_basics.json /tmp/measurement.json
+          python examples/qubo_basics.py > /tmp/qubo.json
+          diff -u results/qubo_basics.json /tmp/qubo.json
       - name: Check notebook structure without running coursework
         run: python scripts/check_notebooks.py

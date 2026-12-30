@@ -1,0 +1,12 @@
+{
+  "probabilities": {
+    "0": 0.5,
+    "1": 0.5
+  },
+  "counts": {
+    "0": 480,
+    "1": 520
+  },
+  "shots": 1000,
+  "method": "classical seeded sampling of analytical single-qubit amplitudes"
+}

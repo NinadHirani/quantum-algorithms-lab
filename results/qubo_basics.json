@@ -1,0 +1,43 @@
+{
+  "method": "exhaustive classical enumeration",
+  "states": [
+    {
+      "bits": "000",
+      "energy": 0
+    },
+    {
+      "bits": "001",
+      "energy": -7
+    },
+    {
+      "bits": "010",
+      "energy": -5
+    },
+    {
+      "bits": "011",
+      "energy": -6
+    },
+    {
+      "bits": "100",
+      "energy": -6
+    },
+    {
+      "bits": "101",
+      "energy": -5
+    },
+    {
+      "bits": "110",
+      "energy": -7
+    },
+    {
+      "bits": "111",
+      "energy": 0
+    }
+  ],
+  "minimum_energy": -7,
+  "maximum_cut_weight": 7,
+  "optimal_bitstrings": [
+    "001",
+    "110"
+  ]
+}
