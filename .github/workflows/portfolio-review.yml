@@ -1,0 +1,25 @@
+name: Quantum lab verification
+on:
+  push:
+    branches: [main, unknown-developer/implementation-readiness]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original exercise (standard library only)
+        run: |
+          python -m unittest discover -s tests -v
+          python examples/measurement_basics.py H --shots 1000 --seed 42
+      - name: Check notebook structure without running coursework
+        run: python scripts/check_notebooks.py

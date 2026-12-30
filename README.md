@@ -37,7 +37,7 @@ jupyter notebook
 
 See [`QISKIT_SETUP.md`](QISKIT_SETUP.md) for kernel setup, standard imports and troubleshooting.
 
-All notebooks run end to end on a local simulator (tested with Qiskit 2.x, Qiskit Aer 0.17, Cirq 1.7 and PennyLane 0.45). No quantum hardware account is needed.
+The notebooks are learning material for local simulators. Framework versions and historical notebooks may require environment adjustments; the automated portfolio check validates notebook structure and runs the original measurement exercise, not every course notebook. No quantum hardware account is needed.
 
 ## Related work
 
